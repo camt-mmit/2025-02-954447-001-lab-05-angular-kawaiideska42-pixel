@@ -1,0 +1,17 @@
+h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.status-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #667eea;
+}
+
+.status-table th,
+.status-table td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #667eea;
+}
